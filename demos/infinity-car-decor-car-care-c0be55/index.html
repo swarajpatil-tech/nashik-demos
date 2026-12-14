@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infinity Car Decor &amp; Car Care — Luxury Car Styling in Nashik</title>
+<meta name="description" content="Seat covers, wraps, PPF, ceramic coating, ambient lighting and complete car care at Infinity Car Decor & Car Care, Govind Nagar, Nashik. Call 90756 07905.">
+<meta property="og:title" content="Infinity Car Decor & Car Care — Style Without Limits">
+<meta property="og:description" content="Luxury car styling and complete car care in Govind Nagar, Nashik. Seat covers · Wraps · PPF · Detailing · Audio.">
+<meta property="og:image" content="img/w11.jpg">
+<meta name="theme-color" content="#08090A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300..600&display=swap" rel="stylesheet">
+<link rel="icon" href="logo.jpg">
+<style>
+:root{
+  --bg:#08090A; --bg2:#0D0F11; --bg3:#121417;
+  --txt:#F3F0EA; --dim:#A29D94; --dim2:#6E6A63;
+  --gold:#D9B25C; --gold-deep:#9A7628;
+  --line:rgba(243,240,234,.11);
+  --serif:"Instrument Serif",Georgia,serif;
+  --sans:"Bricolage Grotesque","Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --body:"Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--txt);font-family:var(--body);
+  font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--gold);color:#0A0A0A}
+
+/* grain */
+.grain{
+  position:fixed;inset:0;z-index:9998;pointer-events:none;opacity:.055;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode:overlay;
+}
+
+/* ---------- header ---------- */
+.hdr{
+  position:fixed;top:0;left:0;right:0;z-index:900;
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+  padding:18px var(--pad);transition:background .5s var(--ease),padding .5s var(--ease),border-color .5s;
+  border-bottom:1px solid transparent;
+}
+.hdr.solid{background:rgba(8,9,10,.82);backdrop-filter:blur(18px) saturate(140%);border-bottom-color:var(--line);padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid rgba(217,178,92,.4)}
+.brand b{font-family:var(--sans);font-weight:700;letter-spacing:.16em;font-size:13px;line-height:1.15;display:block}
+.brand span{font-size:9.5px;letter-spacing:.34em;color:var(--dim2);text-transform:uppercase}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);transition:color .3s;position:relative}
+.nav a:after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:0;background:var(--gold);transition:width .4s var(--ease)}
+.nav a:hover{color:var(--txt)}
+.nav a:hover:after{width:100%}
+.pill{
+  display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(217,178,92,.5);
+  border-radius:100px;padding:10px 18px;font-size:12px;letter-spacing:.1em;
+  color:var(--gold);transition:.4s var(--ease);white-space:nowrap;
+}
+.pill:hover{background:var(--gold);color:#0A0A0A;border-color:var(--gold)}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;align-items:center;justify-content:center}
+.burger i{display:block;width:16px;height:1px;background:var(--txt);position:relative}
+.burger i:before,.burger i:after{content:"";position:absolute;left:0;width:16px;height:1px;background:var(--txt)}
+.burger i:before{top:-5px}.burger i:after{top:5px}
+
+/* mobile menu */
+.menu{position:fixed;inset:0;z-index:950;background:#08090A;display:flex;flex-direction:column;
+  padding:26px var(--pad) 40px;transform:translateY(-101%);transition:transform .7s var(--ease)}
+.menu.open{transform:none}
+.menu-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}
+.menu a.mlink{font-family:var(--sans);font-weight:600;font-size:clamp(30px,9vw,44px);letter-spacing:-.02em;
+  padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+.menu a.mlink small{font-family:var(--body);font-size:11px;letter-spacing:.2em;color:var(--dim2)}
+.menu-foot{margin-top:auto;display:flex;flex-direction:column;gap:10px;font-size:13px;color:var(--dim)}
+.xbtn{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:18px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:calc(var(--pad) + 74px) var(--pad) clamp(40px,6vw,80px);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;
+  background:radial-gradient(120% 80% at 78% 18%,rgba(217,178,92,.13),transparent 55%),
+             radial-gradient(90% 70% at 8% 90%,rgba(217,178,92,.05),transparent 60%);
+  pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(24px,4vw,60px);align-items:center;max-width:1360px;margin:0 auto}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim2);margin-bottom:26px}
+.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
+h1{
+  font-family:var(--sans);font-weight:600;letter-spacing:-.045em;line-height:.86;
+  font-size:clamp(56px,9.4vw,132px);margin:0 0 26px;
+}
+h1 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--gold);letter-spacing:-.02em}
+.hero p.lede{font-size:clamp(15px,1.35vw,18px);line-height:1.65;color:var(--dim);max-width:44ch;margin:0 0 34px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{
+  position:relative;display:inline-flex;align-items:center;gap:11px;border-radius:100px;
+  padding:16px 30px;font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;font-weight:500;
+  transition:transform .5s var(--ease),background .4s,color .4s,border-color .4s;overflow:hidden;
+}
+.btn-gold{background:var(--gold);color:#0A0A0A}
+.btn-gold:hover{background:#EFCB79;transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line);color:var(--txt)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+.hero-meta div{font-size:12px;color:var(--dim);display:flex;align-items:center;gap:8px;letter-spacing:.04em}
+.hero-meta b{color:var(--txt);font-weight:500}
+.star{color:var(--gold)}
+
+.hero-art{position:relative;height:clamp(420px,72vh,700px)}
+.shot{position:absolute;overflow:hidden;border-radius:2px;background:var(--bg3);will-change:transform}
+.shot img{width:100%;height:100%;object-fit:cover}
+.shot-a{inset:0 0 8% 12%;box-shadow:0 40px 90px -40px rgba(0,0,0,.9)}
+.shot-b{width:42%;aspect-ratio:4/5;left:-2%;bottom:0;border:1px solid rgba(243,240,234,.14);box-shadow:0 30px 60px -30px #000}
+.tagchip{
+  position:absolute;left:calc(12% + 14px);top:14px;z-index:2;background:rgba(8,9,10,.72);
+  backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:100px;padding:7px 14px;
+  font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--txt)
+}
+.tagchip.b{left:auto;right:calc(58% + 10px);top:auto;bottom:12px}
+.reveal-clip{clip-path:inset(0 0 100% 0);transition:clip-path 1.2s var(--ease)}
+.reveal-clip.in{clip-path:inset(0 0 0 0)}
+
+/* ---------- ticker ---------- */
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:var(--bg2);padding:16px 0}
+.ticker-track{display:flex;width:max-content;animation:slide 42s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-track span{
+  font-family:var(--sans);font-weight:500;font-size:12px;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--dim);padding:0 26px;display:flex;align-items:center;gap:26px;white-space:nowrap
+}
+.ticker-track span:after{content:"♾";color:var(--gold);font-size:13px;letter-spacing:0}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line);max-width:100%}
+.stats div{padding:clamp(28px,4vw,52px) var(--pad);border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:var(--sans);font-weight:600;font-size:clamp(30px,3.6vw,50px);letter-spacing:-.04em;line-height:1}
+.stats b i{font-style:normal;color:var(--gold);font-size:.6em;vertical-align:top;margin-left:2px}
+.stats small{display:block;margin-top:10px;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim2)}
+
+/* ---------- section shell ---------- */
+section{position:relative}
+.wrap{max-width:1360px;margin:0 auto;padding:clamp(70px,9vw,140px) var(--pad)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:clamp(38px,5vw,70px)}
+h2{font-family:var(--sans);font-weight:600;font-size:clamp(34px,5vw,70px);letter-spacing:-.04em;line-height:.94;margin:0;max-width:16ch}
+h2 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--gold)}
+.sec-head p{max-width:38ch;color:var(--dim);font-size:15px;line-height:1.7;margin:0}
+
+/* manifesto */
+.manifesto{background:var(--bg2);border-bottom:1px solid var(--line)}
+.mani-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(30px,5vw,80px);align-items:start}
+.mani-grid h2{font-size:clamp(30px,4.4vw,62px);max-width:20ch}
+.mani-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.mani-list div{padding:20px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:baseline}
+.mani-list span{font-size:10px;color:var(--gold);letter-spacing:.2em}
+.mani-list p{margin:0;font-size:14.5px;line-height:1.5;color:var(--dim)}
+.mani-list p b{color:var(--txt);font-weight:500;display:block;margin-bottom:3px;font-size:15px}
+
+/* ---------- services ---------- */
+.svc{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(24px,4vw,64px);align-items:start}
+.svc-art{position:sticky;top:96px;aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--bg3)}
+.svc-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);
+  transition:opacity .8s var(--ease),transform 1.4s var(--ease)}
+.svc-art img.on{opacity:1;transform:scale(1)}
+.svc-art .badge{position:absolute;left:16px;bottom:16px;z-index:3;font-size:10px;letter-spacing:.2em;
+  text-transform:uppercase;background:rgba(8,9,10,.7);backdrop-filter:blur(8px);border:1px solid var(--line);
+  border-radius:100px;padding:8px 14px}
+.svc-list{border-top:1px solid var(--line)}
+.svc-row{border-bottom:1px solid var(--line);padding:0;cursor:pointer}
+.svc-row .hd{display:flex;align-items:baseline;gap:18px;padding:24px 4px;transition:padding .4s var(--ease)}
+.svc-row .num{font-size:10.5px;color:var(--gold);letter-spacing:.16em;min-width:26px;padding-top:4px}
+.svc-row h3{font-family:var(--sans);font-weight:500;font-size:clamp(19px,2.1vw,27px);letter-spacing:-.02em;margin:0;flex:1;transition:color .35s}
+.svc-row .plus{width:22px;height:22px;position:relative;flex:none;align-self:center}
+.svc-row .plus:before,.svc-row .plus:after{content:"";position:absolute;background:var(--dim);transition:.4s var(--ease)}
+.svc-row .plus:before{left:0;top:10.5px;width:22px;height:1px}
+.svc-row .plus:after{top:0;left:10.5px;height:22px;width:1px}
+.svc-row.open .plus:after{transform:rotate(90deg);opacity:0}
+.svc-row.open h3,.svc-row:hover h3{color:var(--gold)}
+.svc-body{max-height:0;overflow:hidden;transition:max-height .6s var(--ease)}
+.svc-body .inner{padding:0 4px 28px 44px;display:grid;grid-template-columns:1fr;gap:12px}
+.svc-body p{margin:0;font-size:14.5px;line-height:1.7;color:var(--dim);max-width:52ch}
+.svc-body ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.svc-body li{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:100px;padding:6px 12px}
+.svc-row .thumb-m{display:none}
+
+/* ---------- gallery ---------- */
+.work{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:34px}
+.filters button{
+  font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:10px 18px;border-radius:100px;
+  border:1px solid var(--line);color:var(--dim);transition:.35s var(--ease)
+}
+.filters button:hover{border-color:rgba(217,178,92,.5);color:var(--txt)}
+.filters button.on{background:var(--txt);color:#0A0A0A;border-color:var(--txt)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.card{position:relative;overflow:hidden;background:var(--bg3);aspect-ratio:4/5;cursor:pointer;border-radius:2px;
+  transition:opacity .5s var(--ease),transform .5s var(--ease),filter .5s}
+.card.hide{display:none}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),filter .6s}
+.card:hover img{transform:scale(1.07)}
+.card:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,9,10,.86),rgba(8,9,10,0) 46%);opacity:.9;transition:opacity .5s}
+.card .cap{position:absolute;left:14px;right:14px;bottom:13px;z-index:2;transform:translateY(4px);transition:transform .5s var(--ease)}
+.card:hover .cap{transform:none}
+.card .cap b{display:block;font-family:var(--sans);font-weight:500;font-size:13.5px;letter-spacing:-.01em}
+.card .cap span{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.card.tall{grid-row:span 2;aspect-ratio:auto}
+.card.wide{grid-column:span 2;aspect-ratio:16/11}
+
+/* ---------- builder ---------- */
+.builder{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:start}
+.step{margin-bottom:34px}
+.step>label{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim2);margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{
+  border:1px solid var(--line);border-radius:100px;padding:12px 20px;font-size:13px;color:var(--dim);
+  transition:.35s var(--ease);letter-spacing:.02em
+}
+.chip:hover{border-color:rgba(217,178,92,.55);color:var(--txt)}
+.chip.on{background:var(--gold);border-color:var(--gold);color:#0A0A0A;font-weight:500}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.opt{
+  display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:3px;padding:14px 16px;
+  text-align:left;transition:.35s var(--ease);font-size:13.5px;color:var(--dim)
+}
+.opt:hover{border-color:rgba(217,178,92,.45);color:var(--txt)}
+.opt .bx{width:15px;height:15px;border:1px solid var(--dim2);border-radius:2px;flex:none;position:relative;transition:.3s}
+.opt.on{border-color:var(--gold);background:rgba(217,178,92,.07);color:var(--txt)}
+.opt.on .bx{background:var(--gold);border-color:var(--gold)}
+.opt.on .bx:after{content:"";position:absolute;left:4px;top:1px;width:4px;height:8px;border:solid #0A0A0A;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+
+.build-card{border:1px solid var(--line);border-radius:3px;padding:clamp(22px,3vw,34px);background:linear-gradient(170deg,#101214,#0A0B0C);position:sticky;top:96px}
+.build-card .k{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;display:flex;justify-content:space-between}
+.build-card .veh{font-family:var(--sans);font-weight:600;font-size:clamp(22px,2.6vw,30px);letter-spacing:-.03em;margin:0 0 4px;min-height:1.1em}
+.build-card .veh-sub{font-size:12px;color:var(--dim2);margin-bottom:22px;letter-spacing:.04em}
+.picked{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-direction:column;gap:9px;min-height:56px}
+.picked li{font-size:13.5px;display:flex;gap:10px;align-items:center;color:var(--txt);animation:pop .45s var(--ease)}
+.picked li:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
+.picked .empty{color:var(--dim2);font-style:italic;font-size:13px}
+.picked .empty:before{display:none}
+.bar{height:2px;background:rgba(243,240,234,.12);margin-bottom:22px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .6s var(--ease)}
+.build-card .go{width:100%;justify-content:center;margin-bottom:12px}
+.build-card .note{font-size:11px;color:var(--dim2);line-height:1.6;text-align:center;margin:0}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+
+/* ---------- instagram ---------- */
+.insta{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ig-card{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,60px);align-items:center}
+.ig-left .logo{width:78px;height:78px;border-radius:50%;object-fit:cover;border:1px solid rgba(217,178,92,.4);margin-bottom:22px}
+.ig-left .handle{font-family:var(--sans);font-weight:600;font-size:clamp(24px,3.4vw,40px);letter-spacing:-.03em;margin:0 0 8px}
+.ig-left .sub{color:var(--dim);font-size:14px;line-height:1.7;margin:0 0 24px;max-width:34ch}
+.ig-stats{display:flex;gap:34px;margin-bottom:26px}
+.ig-stats b{display:block;font-family:var(--sans);font-weight:600;font-size:clamp(24px,3vw,34px);letter-spacing:-.03em}
+.ig-stats span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim2)}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ig-grid a{position:relative;overflow:hidden;aspect-ratio:1;border-radius:2px;background:var(--bg3)}
+.ig-grid img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease),opacity .4s}
+.ig-grid a:hover img{transform:scale(1.08);opacity:.72}
+
+/* ---------- reviews ---------- */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rev{border:1px solid var(--line);border-radius:3px;padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;gap:16px;background:var(--bg2)}
+.rev .stars{color:var(--gold);letter-spacing:.22em;font-size:12px}
+.rev q{font-family:var(--sans);font-weight:400;font-size:clamp(16px,1.7vw,20px);line-height:1.4;letter-spacing:-.015em;quotes:none;color:var(--txt)}
+.rev .who{margin-top:auto;display:flex;align-items:center;gap:10px;font-size:12px;color:var(--dim)}
+.rev .who i{width:26px;height:26px;border-radius:50%;background:rgba(217,178,92,.16);color:var(--gold);display:grid;place-items:center;font-style:normal;font-size:10.5px}
+.g-score{display:flex;align-items:baseline;gap:12px;margin-top:8px}
+.g-score b{font-family:var(--sans);font-weight:600;font-size:clamp(30px,3.4vw,44px);letter-spacing:-.04em}
+
+/* ---------- visit ---------- */
+.visit{background:var(--bg2);border-top:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(24px,4vw,60px);align-items:start}
+.info{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.info .row{display:grid;grid-template-columns:104px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.info .row span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim2);padding-top:4px}
+.info .row p{margin:0;font-size:15px;line-height:1.6}
+.info .row a:hover{color:var(--gold)}
+.info .row small{display:block;color:var(--dim);font-size:12.5px;margin-top:4px}
+.map{aspect-ratio:4/3;border:1px solid var(--line);border-radius:3px;overflow:hidden;filter:grayscale(.35) contrast(1.05);background:var(--bg3)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+
+/* ---------- cta ---------- */
+.cta-band{position:relative;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cta-band .bgimg{position:absolute;inset:0}
+.cta-band .bgimg img{width:100%;height:100%;object-fit:cover;opacity:.34}
+.cta-band .bgimg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#08090A 6%,rgba(8,9,10,.72) 55%,rgba(8,9,10,.5))}
+.cta-band .wrap{position:relative;display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.cta-band h2{max-width:14ch}
+.cta-band .cta-r{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+
+/* ---------- footer ---------- */
+footer{padding:clamp(48px,6vw,80px) var(--pad) 40px;background:#060708}
+.f-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:44px;border-bottom:1px solid var(--line)}
+.f-top p{color:var(--dim);font-size:13px;line-height:1.7;max-width:32ch;margin:14px 0 0}
+.f-col b{display:block;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim2);margin-bottom:16px}
+.f-col a{display:block;font-size:13.5px;color:var(--dim);padding:6px 0;transition:color .3s}
+.f-col a:hover{color:var(--gold)}
+.f-bot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:26px;font-size:11.5px;color:var(--dim2);letter-spacing:.03em}
+.f-bot a{color:var(--dim)}
+.f-bot a:hover{color:var(--gold)}
+
+/* ---------- lightbox ---------- */
+.lb{position:fixed;inset:0;z-index:9990;background:rgba(4,5,6,.96);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb figure{margin:0;max-width:min(92vw,720px);width:100%;position:relative}
+.lb img{width:100%;max-height:80vh;object-fit:contain;border-radius:2px}
+.lb figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:14px;font-size:12px;color:var(--dim)}
+.lb figcaption b{color:var(--txt);font-weight:500;font-family:var(--sans)}
+.lb .navb{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;
+  border:1px solid var(--line);display:grid;place-items:center;background:rgba(8,9,10,.6);font-size:18px}
+.lb .prev{left:-64px}.lb .next{right:-64px}
+.lb .close{position:absolute;top:-52px;right:0;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:16px}
+
+/* ---------- mobile bar ---------- */
+.mobar{position:fixed;left:0;right:0;bottom:0;z-index:880;display:none;grid-template-columns:1fr 1fr;
+  border-top:1px solid var(--line);background:rgba(8,9,10,.94);backdrop-filter:blur(14px)}
+.mobar a{padding:15px 8px;text-align:center;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+.mobar a:first-child{border-right:1px solid var(--line);color:var(--dim)}
+.mobar a:last-child{background:var(--gold);color:#0A0A0A;font-weight:500}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .95s var(--ease),transform .95s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .nav{display:none}
+  .burger{display:flex}
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero-art{height:clamp(400px,64vw,560px);order:-1}
+  .shot-a{inset:0 0 10% 18%}
+  .svc{grid-template-columns:1fr}
+  .svc-art{display:none}
+  .svc-row .thumb-m{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;margin-top:4px;border-radius:2px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .card.wide{grid-column:span 2}
+  .builder,.ig-card,.visit-grid,.mani-grid{grid-template-columns:1fr}
+  .build-card{position:static}
+  .rev-grid{grid-template-columns:1fr}
+  .f-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div:nth-child(2){border-right:0}
+  .stats div:nth-child(1),.stats div:nth-child(2){border-bottom:1px solid var(--line)}
+  .grid{grid-template-columns:1fr 1fr;gap:8px}
+  .card.tall{grid-row:span 1;aspect-ratio:4/5}
+  .card.wide{grid-column:span 2;aspect-ratio:4/3}
+  .opts{grid-template-columns:1fr}
+  .mobar{display:grid}
+  body{padding-bottom:52px}
+  .ig-grid{grid-template-columns:repeat(3,1fr)}
+  .lb .prev{left:4px}.lb .next{right:4px}
+  .lb .close{top:-48px;right:0}
+  .hero-meta{gap:16px}
+  .cta-band .wrap{align-items:flex-start}
+  .f-top{grid-template-columns:1fr}
+  .info .row{grid-template-columns:1fr;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none}
+  .reveal-clip{clip-path:none}
+}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<header class="hdr" id="hdr">
+  <a class="brand" href="#top" aria-label="Infinity Car Decor home">
+    <img src="logo.jpg" alt="Infinity Car Decor logo">
+    <span><b>INFINITY</b><span>Car Decor &amp; Care</span></span>
+  </a>
+  <nav class="nav">
+    <a href="#work">The work</a>
+    <a href="#services">Services</a>
+    <a href="#build">Build yours</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="pill" href="tel:+919075607905">☏ 90756 07905</a>
+  <button class="burger" id="burger" aria-label="Open menu"><i></i></button>
+</header>
+
+<div class="menu" id="menu">
+  <div class="menu-top">
+    <a class="brand" href="#top"><img src="logo.jpg" alt=""><span><b>INFINITY</b><span>Car Decor &amp; Care</span></span></a>
+    <button class="xbtn" id="closeMenu" aria-label="Close menu">✕</button>
+  </div>
+  <a class="mlink" href="#work">The work <small>01</small></a>
+  <a class="mlink" href="#services">Services <small>02</small></a>
+  <a class="mlink" href="#build">Build yours <small>03</small></a>
+  <a class="mlink" href="#visit">Visit <small>04</small></a>
+  <div class="menu-foot">
+    <a href="tel:+919075607905">+91 90756 07905</a>
+    <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener">@infinity_car_decor05</a>
+    <span>Mumbai Naka, Govind Nagar, Nashik 422009</span>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow rv">Govind Nagar · Nashik · Maharashtra</div>
+        <h1 class="rv">Style<br>without<br><em>limits.</em></h1>
+        <p class="lede rv">Seat covers, wraps, paint protection, ambient lighting and complete car care — one studio in Nashik for everything your car deserves.</p>
+        <div class="hero-cta rv">
+          <a class="btn btn-gold" href="#build">Build your upgrade →</a>
+          <a class="btn btn-ghost" href="#work">See the work</a>
+        </div>
+        <div class="hero-meta rv">
+          <div><span class="star">★★★★★</span> <b>5.0</b> on Google</div>
+          <div><b>807</b> on Instagram</div>
+          <div><b>Mon–Sat</b> 10am–10pm</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="shot shot-a reveal-clip" data-par="0.05">
+          <img src="img/w11.jpg" alt="Maruti Suzuki Fronx styled at Infinity Car Decor, Nashik" fetchpriority="high">
+          <span class="tagchip">Maruti Fronx · Style package</span>
+        </div>
+        <div class="shot shot-b reveal-clip" data-par="0.11" style="transition-delay:.25s">
+          <img src="img/w19.jpg" alt="Scorpio premium interior upgrade" loading="lazy">
+          <span class="tagchip b">Scorpio · Premium interior</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="track">
+      <span>Seat covers</span><span>Paint protection film</span><span>Ceramic &amp; graphene</span><span>Ambient light</span><span>Audio &amp; screens</span><span>Wraps</span><span>Rubbing &amp; polishing</span><span>Headlights</span><span>7D mats</span><span>Interior PPF</span>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div><b><span class="count" data-to="5" data-dec="1">0</span><i>★</i></b><small>Google rating</small></div>
+    <div><b><span class="count" data-to="807">0</span></b><small>Instagram followers</small></div>
+    <div><b><span class="count" data-to="50">0</span></b><small>Builds posted</small></div>
+    <div><b>10–10</b><small>Open Mon to Sat</small></div>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="manifesto">
+    <div class="wrap mani-grid">
+      <div>
+        <div class="eyebrow rv">The studio</div>
+        <h2 class="rv">We don't sell accessories. We <em>finish</em> cars.</h2>
+      </div>
+      <div class="mani-list rv">
+        <div><span>01</span><p><b>In-house, end to end</b>Fitment, wiring and finishing happen in one place. No third-party handoffs.</p></div>
+        <div><span>02</span><p><b>Factory-level fitment</b>Zero alterations on the original panels wherever a custom kit can do the job.</p></div>
+        <div><span>03</span><p><b>Every build photographed</b>Fifty cars and bikes documented on Instagram. You see the standard before you book.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="rv">Eight ways to change <em>your car.</em></h2>
+        <p class="rv">From a set of seat covers to a full protection package. Tap any service to see what's included.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-art rv" id="svcArt">
+          <img src="img/w16.jpg" alt="Seat cover installation" class="on" data-i="0">
+          <img src="img/w12.jpg" alt="PPF protection" data-i="1">
+          <img src="img/w17.jpg" alt="Ceramic coating" data-i="2">
+          <img src="img/w14.jpg" alt="Rubbing and polishing" data-i="3">
+          <img src="img/w10.jpg" alt="Ambient lighting" data-i="4">
+          <img src="img/w30.jpg" alt="Android screen install" data-i="5">
+          <img src="img/w02.jpg" alt="Headlight upgrade" data-i="6">
+          <img src="img/w08.jpg" alt="Interior upgrade" data-i="7">
+          <span class="badge" id="svcBadge">01 · Seat covers</span>
+        </div>
+        <div class="svc-list" id="svcList">
+          <div class="svc-row" data-i="0">
+            <div class="hd"><span class="num">01</span><h3>Seat covers</h3><span class="plus"></span></div>
+            <div class="svc-body"><div class="inner">
+              <p>Custom-stitched covers built to your car's exact seat geometry — no loose flaps, no slipping. Leather, nappa, alcantara and curtain options.</p>
+              <ul><li>Bucket fitment</li><li>Nappa leather</li><li>Curtains</li><li>Lamination</li><li>Under-thigh support</li></ul>
+              <img class="thumb-m" src="img/w16.jpg" alt="" loading="lazy">
+            </div></div>
+          </div>
+          <div class="svc-row" data-i="1">
+            <div class="hd"><span class="num">02</span><h3>Paint protection film</h3><span class="plus"></span></div>
+            <div class="svc-body"><div class="inner">
+              <p>Self-healing film that takes the stone chips, scratches and swirl marks so your paint doesn't. Gloss or matte, full body or high-impact panels.</p>
+              <ul><li>Full body PPF</li><li>Gloss / matte</li><li>Interior PPF</li><li>Self-healing</li></ul>
+              <img class="thumb-m" src="img/w12.jpg" alt="" loading="lazy">
+            </div></div>
+          </div>
+          <div class="svc-row" data-i="2">
+            <div class="hd"><span class="num">03</span><h3>Ceramic &amp; graphene coating</h3><span class="plus"></span></div>
+            <div class="svc-body"><div class="inner">
+              <p>3M ceramic and graphene coatings that lock in gloss and make the wash effortless. Protection measured in years, not weeks.</p>
+              <ul><li>3M ceramic</li><li>Graphene</li><li>Up to 5 years</li><li>Glass &amp; alloy coating</li></ul>
+              <img class="thumb-m" src="img/w17.jpg" alt="" loading="lazy">
+            </div></div>
+          </div>
+          <div class="svc-row" data-i="3">
+            <div class="hd"><span class="num">04</span><h3>Rubbing &amp; polishing</h3><span class="plus"></span></div>
+            <div class="svc-body"><div class="inner">
+              <p>Machine paint correction that pulls out swirls, water spots and dull patches, then polishes the depth back into the clear coat.</p>
+              <ul><li>Paint correction</li><li>Swirl removal</li><li>Interior deep clean</li><li>Headlight restoration</li></ul>
+              <img class="thumb-m" src="img/w14.jpg" alt="" loading="lazy">
+            </div></div>
+          </div>
+          <div class="svc-row" data-i="4">
+            <div class="hd"><span class="num">05</span><h3>Ambient lighting</h3><span class="plus"></span></div>
+            <div class="svc-body"><div class="inner">
+              <p>Dashboard, footwell and door lighting with factory-level routing — no visible wires, no loose strips, app or stalk control.</p>
+              <ul><li>Dashboard lines</li><li>Footwell</li><li>Door panels</li><li>App control</li></ul>
+              <img class="thumb-m" src="img/w10.jpg" alt="" loading="lazy">
+            </div></div>
+          </div>
+          <div class="svc-row" data-i="5">
+            <div class="hd"><span class="num">06</span><h3>Audio &amp; infotainment</h3><span class="plus"></span></div>
+            <div class="svc-body"><div class="inner">
+              <p>Android screens with wireless Android Auto and CarPlay, steering controls kept working, plus speakers, amps and damping.</p>
+              <ul><li>Android screens</li><li>Android Auto</li><li>Apple CarPlay</li><li>Damping</li><li>Speakers</li></ul>
+              <img class="thumb-m" src="img/w30.jpg" alt="" loading="lazy">
+            </div></div>
+          </div>
+          <div class="svc-row" data-i="6">
+            <div class="hd"><span class="num">07</span><h3>Lighting upgrades</h3><span class="plus"></span></div>
+            <div class="svc-body"><div class="inner">
+              <p>Projector headlights, tri-colour fog lamps and connected tail lamp setups — properly aimed, properly sealed, no fogging.</p>
+              <ul><li>Projectors</li><li>Tri-colour fogs</li><li>Connecting tail lamps</li><li>Auxiliary lamps</li></ul>
+              <img class="thumb-m" src="img/w02.jpg" alt="" loading="lazy">
+            </div></div>
+          </div>
+          <div class="svc-row" data-i="7">
+            <div class="hd"><span class="num">08</span><h3>Interior &amp; accessories</h3><span class="plus"></span></div>
+            <div class="svc-body"><div class="inner">
+              <p>The details that make a cabin feel expensive: steering wraps, 7D mats, AC vent upgrades, chrome and underbody coating.</p>
+              <ul><li>Steering wrap</li><li>7D mats</li><li>AC vents</li><li>Underbody coating</li><li>Chrome delete</li></ul>
+              <img class="thumb-m" src="img/w08.jpg" alt="" loading="lazy">
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="rv">Fifty builds. <em>Zero shortcuts.</em></h2>
+        <p class="rv">Real cars from the studio floor in Govind Nagar. Tap any photo to open it.</p>
+      </div>
+      <div class="filters rv" id="filters">
+        <button class="on" data-f="all">All work</button>
+        <button data-f="seats">Seat covers</button>
+        <button data-f="ppf">PPF &amp; coating</button>
+        <button data-f="light">Lighting</button>
+        <button data-f="interior">Interior &amp; audio</button>
+        <button data-f="detail">Detailing</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- BUILDER -->
+  <section id="build">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="rv">Build your <em>upgrade.</em></h2>
+        <p class="rv">Pick your car and what you want. We'll open WhatsApp with your build already written out, so you only send one message.</p>
+      </div>
+      <div class="builder">
+        <div class="rv">
+          <div class="step">
+            <label>01 — Your vehicle</label>
+            <div class="chips" id="vehChips">
+              <button class="chip" data-v="Hatchback">Hatchback</button>
+              <button class="chip" data-v="Sedan">Sedan</button>
+              <button class="chip" data-v="SUV">SUV</button>
+              <button class="chip" data-v="MUV / 7-seater">MUV / 7-seater</button>
+              <button class="chip" data-v="Luxury car">Luxury car</button>
+              <button class="chip" data-v="Bike">Bike</button>
+            </div>
+          </div>
+          <div class="step">
+            <label>02 — What you want done</label>
+            <div class="opts" id="optList">
+              <button class="opt" data-o="Seat covers"><span class="bx"></span>Seat covers</button>
+              <button class="opt" data-o="Paint protection film (PPF)"><span class="bx"></span>Paint protection film</button>
+              <button class="opt" data-o="Ceramic / graphene coating"><span class="bx"></span>Ceramic / graphene</button>
+              <button class="opt" data-o="Rubbing &amp; polishing"><span class="bx"></span>Rubbing &amp; polishing</button>
+              <button class="opt" data-o="Ambient lighting"><span class="bx"></span>Ambient lighting</button>
+              <button class="opt" data-o="Audio / Android screen"><span class="bx"></span>Audio / screen</button>
+              <button class="opt" data-o="Headlight upgrade"><span class="bx"></span>Headlight upgrade</button>
+              <button class="opt" data-o="7D mats &amp; interior"><span class="bx"></span>Mats &amp; interior</button>
+              <button class="opt" data-o="Wraps"><span class="bx"></span>Wraps</button>
+              <button class="opt" data-o="Underbody coating"><span class="bx"></span>Underbody coating</button>
+            </div>
+          </div>
+        </div>
+        <aside class="build-card rv">
+          <div class="k"><span>Your build</span><span id="pickedCount">0 selected</span></div>
+          <p class="veh" id="buildVeh">Your car</p>
+          <div class="veh-sub" id="buildSub">Pick a vehicle type to start</div>
+          <ul class="picked" id="pickedList"><li class="empty">Nothing selected yet</li></ul>
+          <div class="bar"><i id="buildBar"></i></div>
+          <a class="btn btn-gold go" id="waBtn" href="https://wa.me/919075607905" target="_blank" rel="noopener">Send this on WhatsApp →</a>
+          <p class="note">No prices here — Infinity shares an exact quote on WhatsApp after seeing your car. Studio visits are free.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="insta">
+    <div class="wrap ig-card">
+      <div class="ig-left">
+        <img class="logo" src="logo.jpg" alt="Infinity Car Decor logo">
+        <div class="eyebrow rv">On Instagram</div>
+        <p class="handle rv">@infinity_car_decor05</p>
+        <p class="sub rv">Every build goes up here first — new cars, new finishes, new arrivals. Follow along.</p>
+        <div class="ig-stats rv">
+          <div><b><span class="count" data-to="807">0</span></b><span>Followers</span></div>
+          <div><b><span class="count" data-to="50">0</span></b><span>Posts</span></div>
+          <div><b>5.0★</b><span>Google</span></div>
+        </div>
+        <a class="btn btn-gold rv" href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener">Follow on Instagram ↗</a>
+      </div>
+      <div class="ig-grid rv">
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="img/w23.jpg" alt="Innova Crysta seat covers" loading="lazy"></a>
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="img/w31.jpg" alt="Skoda Rapid ambient light" loading="lazy"></a>
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="img/w22.jpg" alt="Safari leather seat covers" loading="lazy"></a>
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="img/w33.jpg" alt="GTR tri-colour fog lamps" loading="lazy"></a>
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="img/w27.jpg" alt="Ertiga PPF" loading="lazy"></a>
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="img/w19.jpg" alt="Scorpio interior" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 class="rv">Rated <em>5.0</em> on Google.</h2>
+          <div class="g-score rv"><b>5.0</b><span style="color:var(--gold);letter-spacing:.2em">★★★★★</span><span style="color:var(--dim2);font-size:12px">from 5 reviews</span></div>
+        </div>
+        <p class="rv">Unedited reviews from the studio's Google listing.</p>
+      </div>
+      <div class="rev-grid">
+        <div class="rev rv"><div class="stars">★★★★★</div><q>Best Car Decor and Detailing Shop</q><div class="who"><i>G</i>Gaming 0001 · Google review</div></div>
+        <div class="rev rv" style="transition-delay:.08s"><div class="stars">★★★★★</div><q>Best detailing shop</q><div class="who"><i>A</i>ABHISHEK UNIQUE GAMING · Google review</div></div>
+        <div class="rev rv" style="transition-delay:.16s"><div class="stars">★★★★★</div><q>Nice fitting seat cover car decor accessories</q><div class="who"><i>D</i>Dhruv Torne 32 · Google review</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <div class="eyebrow rv">Find the studio</div>
+        <h2 class="rv" style="margin-bottom:34px">Come see the <em>finish.</em></h2>
+        <div class="info rv">
+          <div class="row"><span>Address</span><p>Infinity Car Decor &amp; Car Care<br>Mumbai Naka, Govind Nagar<br>Nashik, Maharashtra 422009</p></div>
+          <div class="row"><span>Hours</span><p>Monday – Saturday · 10:00 am – 10:00 pm<small>Sunday closed</small></p></div>
+          <div class="row"><span>Call</span><p><a href="tel:+919075607905">+91 90756 07905</a><small>WhatsApp on the same number</small></p></div>
+          <div class="row"><span>Instagram</span><p><a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener">@infinity_car_decor05</a><small>807 followers · 50 posts</small></p></div>
+          <div class="row"><span>Google</span><p><a href="https://www.google.com/maps/search/Infinity+Car+Decor+Govind+Nagar+Nashik" target="_blank" rel="noopener">5.0 ★ · 5 reviews</a><small>Open now, closes 10 pm</small></p></div>
+        </div>
+      </div>
+      <div class="map rv">
+        <iframe title="Map to Infinity Car Decor, Govind Nagar, Nashik" src="https://maps.google.com/maps?q=Infinity%20Car%20Decor%20%26%20Car%20Care%2C%20Govind%20Nagar%2C%20Nashik&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="bgimg"><img src="img/w13.jpg" alt="" loading="lazy"></div>
+    <div class="wrap">
+      <h2 class="rv">Your car is one visit away.</h2>
+      <div class="cta-r rv">
+        <a class="btn btn-gold" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor!%20I%20saw%20your%20website%20and%20want%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener">WhatsApp the studio →</a>
+        <a class="btn btn-ghost" href="tel:+919075607905">☏ 90756 07905</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="f-top">
+    <div>
+      <a class="brand" href="#top"><img src="logo.jpg" alt=""><span><b>INFINITY</b><span>Car Decor &amp; Care</span></span></a>
+      <p>Luxury car styling and complete car care at Mumbai Naka, Govind Nagar, Nashik. Upgrade your ride to infinity ♾️</p>
+    </div>
+    <div class="f-col">
+      <b>Explore</b>
+      <a href="#work">The work</a>
+      <a href="#services">Services</a>
+      <a href="#build">Build yours</a>
+      <a href="#visit">Visit the studio</a>
+    </div>
+    <div class="f-col">
+      <b>Reach us</b>
+      <a href="tel:+919075607905">+91 90756 07905</a>
+      <a href="https://wa.me/919075607905" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.google.com/maps/search/Infinity+Car+Decor+Govind+Nagar+Nashik" target="_blank" rel="noopener">Google Maps</a>
+    </div>
+  </div>
+  <div class="f-bot">
+    <span>© <span id="yr">2026</span> Infinity Car Decor &amp; Car Care · Nashik</span>
+    <span>Demo preview built by <a href="https://swarajpatil1.netlify.app" target="_blank" rel="noopener">Swaraj Patil</a></span>
+  </div>
+</footer>
+
+<div class="mobar">
+  <a href="tel:+919075607905">Call studio</a>
+  <a href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor!%20I%20saw%20your%20website." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<div class="lb" id="lb" aria-modal="true" role="dialog">
+  <figure>
+    <button class="close" id="lbClose" aria-label="Close">✕</button>
+    <img id="lbImg" src="" alt="">
+    <figcaption><b id="lbTitle"></b><span id="lbCat"></span></figcaption>
+    <button class="navb prev" id="lbPrev" aria-label="Previous">←</button>
+    <button class="navb next" id="lbNext" aria-label="Next">→</button>
+  </figure>
+</div>
+
+<script>
+(function(){
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ticker duplicate */
+  var track=$('#track'); if(track){track.innerHTML+=track.innerHTML;}
+
+  /* header */
+  var hdr=$('#hdr');
+  var onScroll=function(){ hdr.classList.toggle('solid', window.scrollY>40); };
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  /* menu */
+  var menu=$('#menu');
+  $('#burger').addEventListener('click',function(){menu.classList.add('open');document.body.style.overflow='hidden'});
+  $('#closeMenu').addEventListener('click',closeMenu);
+  $$('.mlink',menu).forEach(function(a){a.addEventListener('click',closeMenu)});
+  function closeMenu(){menu.classList.remove('open');document.body.style.overflow=''}
+
+  /* reveal */
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  $$('.rv,.reveal-clip').forEach(function(el,i){
+    if(!el.classList.contains('rv')){ io.observe(el); return; }
+    el.style.transitionDelay=(Math.min(i,4)*0.06)+'s';
+    io.observe(el);
+  });
+
+  /* counters */
+  var cio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting) return; cio.unobserve(e.target);
+      var el=e.target, to=parseFloat(el.dataset.to), dec=parseInt(el.dataset.dec||'0',10), t0=null;
+      var step=function(t){
+        if(!t0) t0=t; var p=Math.min((t-t0)/1300,1), v=to*(1-Math.pow(1-p,3));
+        el.textContent=dec?v.toFixed(dec):Math.round(v);
+        if(p<1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  },{threshold:.6});
+  $$('.count').forEach(function(el){cio.observe(el)});
+
+  /* parallax */
+  if(!reduced){
+    var shots=$$('[data-par]');
+    var raf=null;
+    window.addEventListener('scroll',function(){
+      if(raf) return;
+      raf=requestAnimationFrame(function(){
+        var y=window.scrollY;
+        shots.forEach(function(s){ s.style.transform='translate3d(0,'+(y*parseFloat(s.dataset.par))+'px,0)'; });
+        raf=null;
+      });
+    },{passive:true});
+  }
+
+  /* services */
+  var rows=$$('.svc-row'), artImgs=$$('#svcArt img'), badge=$('#svcBadge');
+  var labels=['Seat covers','Paint protection film','Ceramic & graphene','Rubbing & polishing','Ambient lighting','Audio & infotainment','Lighting upgrades','Interior & accessories'];
+  function openRow(i){
+    rows.forEach(function(r){
+      var on=r.dataset.i===String(i);
+      r.classList.toggle('open',on);
+      var b=$('.svc-body',r); b.style.maxHeight= on? b.scrollHeight+'px':'0px';
+    });
+    artImgs.forEach(function(im){im.classList.toggle('on',im.dataset.i===String(i))});
+    badge.textContent=('0'+(i+1)).slice(-2)+' · '+labels[i];
+  }
+  rows.forEach(function(r){
+    r.addEventListener('mouseenter',function(){ if(window.innerWidth>1080) openRow(r.dataset.i) });
+    r.addEventListener('click',function(){
+      var willOpen=!r.classList.contains('open');
+      if(willOpen){openRow(r.dataset.i)} else {r.classList.remove('open');$('.svc-body',r).style.maxHeight='0px'}
+    });
+  });
+  openRow(0);
+  window.addEventListener('resize',function(){
+    rows.forEach(function(r){ if(r.classList.contains('open')){ $('.svc-body',r).style.maxHeight=$('.svc-body',r).scrollHeight+'px'; } });
+  });
+
+  /* gallery */
+  var photos=[
+    {s:'w11',t:'Maruti Fronx · Style package',c:'detail',k:'Detailing',big:'wide'},
+    {s:'w16',t:'Innova · Seat cover upgrade',c:'seats',k:'Seat covers'},
+    {s:'w31',t:'Skoda Rapid · Ambient light',c:'light',k:'Lighting'},
+    {s:'w12',t:'Scorpio-N · PPF protection',c:'ppf',k:'PPF & coating',big:'tall'},
+    {s:'w23',t:'Innova Crysta · Covers with curtains',c:'seats',k:'Seat covers'},
+    {s:'w02',t:'Thar Roxx · Headlight upgrade',c:'light',k:'Lighting',big:'tall'},
+    {s:'w19',t:'Scorpio · Premium interior',c:'interior',k:'Interior & audio'},
+    {s:'w14',t:'XEV9E · Rubbing & polishing',c:'detail',k:'Detailing'},
+    {s:'w22',t:'Safari · Leather seat covers',c:'seats',k:'Seat covers'},
+    {s:'w10',t:'Fortuner · Ambient lighting',c:'light',k:'Lighting'},
+    {s:'w17',t:'Meteor 650 · Ceramic coating',c:'ppf',k:'PPF & coating'},
+    {s:'w30',t:'Scorpio · Android screen',c:'interior',k:'Interior & audio'},
+    {s:'w27',t:'Ertiga · PPF gloss finish',c:'ppf',k:'PPF & coating'},
+    {s:'w08',t:'Thar · AC vents & deep clean',c:'interior',k:'Interior & audio'},
+    {s:'w33',t:'GTR · Tri-colour fog lamps',c:'light',k:'Lighting'},
+    {s:'w21',t:'Fronx · Moco 3-lens aux lights',c:'light',k:'Lighting'},
+    {s:'w13',t:'Tata Safari · Full upgrade',c:'detail',k:'Detailing'},
+    {s:'w24',t:'Innova · 5-year protection',c:'ppf',k:'PPF & coating'}
+  ];
+  var grid=$('#grid');
+  grid.innerHTML=photos.map(function(p,i){
+    return '<article class="card '+(p.big||'')+'" data-c="'+p.c+'" data-i="'+i+'">'+
+      '<img src="img/'+p.s+'.jpg" alt="'+p.t+'" loading="lazy">'+
+      '<div class="cap"><span>'+p.k+'</span><b>'+p.t+'</b></div></article>';
+  }).join('');
+
+  var cards=$$('.card',grid);
+  $$('#filters button').forEach(function(b){
+    b.addEventListener('click',function(){
+      $$('#filters button').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');
+      var f=b.dataset.f;
+      cards.forEach(function(c){
+        var show=(f==='all'||c.dataset.c===f);
+        c.classList.toggle('hide',!show);
+      });
+    });
+  });
+
+  /* lightbox */
+  var lb=$('#lb'), lbImg=$('#lbImg'), lbTitle=$('#lbTitle'), lbCat=$('#lbCat'), cur=0;
+  function showLb(i){
+    var list=photos.filter(function(p){return true});
+    cur=(i+list.length)%list.length;
+    var p=list[cur];
+    lbImg.src='img/'+p.s+'.jpg'; lbImg.alt=p.t; lbTitle.textContent=p.t; lbCat.textContent=p.k;
+    lb.classList.add('on'); document.body.style.overflow='hidden';
+  }
+  cards.forEach(function(c){ c.addEventListener('click',function(){ showLb(parseInt(c.dataset.i,10)); }); });
+  $('#lbClose').addEventListener('click',function(){lb.classList.remove('on');document.body.style.overflow=''});
+  $('#lbPrev').addEventListener('click',function(){showLb(cur-1)});
+  $('#lbNext').addEventListener('click',function(){showLb(cur+1)});
+  lb.addEventListener('click',function(e){ if(e.target===lb){lb.classList.remove('on');document.body.style.overflow=''} });
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('on')) return;
+    if(e.key==='Escape'){lb.classList.remove('on');document.body.style.overflow=''}
+    if(e.key==='ArrowRight') showLb(cur+1);
+    if(e.key==='ArrowLeft') showLb(cur-1);
+  });
+
+  /* builder */
+  var veh=null, picked=[];
+  var vehChips=$$('#vehChips .chip'), opts=$$('#optList .opt');
+  var bVeh=$('#buildVeh'), bSub=$('#buildSub'), bList=$('#pickedList'), bBar=$('#buildBar'), bCount=$('#pickedCount'), waBtn=$('#waBtn');
+  var vehSub={ 'Hatchback':'Compact and quick to fit','Sedan':'Comfort-focused builds','SUV':'Our most common build','MUV / 7-seater':'Family and fleet work','Luxury car':'Full protection packages','Bike':'Coating and detailing' };
+  function render(){
+    bVeh.textContent=veh||'Your car';
+    bSub.textContent=veh?(vehSub[veh]||''):'Pick a vehicle type to start';
+    bList.innerHTML = picked.length
+      ? picked.map(function(p){return '<li>'+p+'</li>'}).join('')
+      : '<li class="empty">Nothing selected yet</li>';
+    var pct=Math.round((picked.length/10)*100);
+    bBar.style.width=(veh?Math.max(pct,6):pct)+'%';
+    bCount.textContent=picked.length+' selected';
+    var msg='Hi Infinity Car Decor! I want a quote'+(veh?(' for my '+veh):'')+
+      (picked.length?(' for: '+picked.join(', ')):'')+'. Sent from your website.';
+    waBtn.href='https://wa.me/919075607905?text='+encodeURIComponent(msg);
+  }
+  vehChips.forEach(function(c){
+    c.addEventListener('click',function(){
+      vehChips.forEach(function(x){x.classList.remove('on')});
+      c.classList.add('on'); veh=c.dataset.v; render();
+    });
+  });
+  opts.forEach(function(o){
+    o.addEventListener('click',function(){
+      var name=o.dataset.o;
+      var i=picked.indexOf(name);
+      if(i>-1){picked.splice(i,1);o.classList.remove('on')}
+      else{picked.push(name);o.classList.add('on')}
+      render();
+    });
+  });
+  render();
+
+  $('#yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
