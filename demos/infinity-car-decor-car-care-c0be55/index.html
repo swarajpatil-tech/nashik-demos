@@ -7,12 +7,13 @@
 <meta name="description" content="Step into the studio at Govind Nagar, Nashik. Seat covers, wraps, PPF, ceramic coating, ambient lighting and complete car care at Infinity Car Decor & Car Care. 90756 07905.">
 <meta property="og:title" content="Infinity Car Decor & Car Care — Style Without Limits">
 <meta property="og:description" content="Luxury car styling and complete car care in Govind Nagar, Nashik.">
-<meta property="og:image" content="img/hero.jpg">
+<meta property="og:image" content="img/hero.webp">
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
 <meta name="theme-color" content="#F7F4ED">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="icon" href="logo.jpg">
+<link rel="icon" href="logo.webp">
 <style>
 :root{
   /* one palette: warm paper, ink, brass. dark is used only for the hero photo and the footer */
@@ -109,9 +110,13 @@ h2 em{font-style:italic;color:var(--brass)}
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;color:#fff;overflow:hidden;isolation:isolate;
   padding:calc(var(--strip-h) + var(--nav-h) + clamp(14px,3.2vh,40px)) var(--pad) 0}
-.hero picture{position:absolute;inset:0;z-index:-2}
-.hero-img{width:100%;height:100%;object-fit:cover;object-position:center 46%;animation:ken 30s ease-out both}
-@keyframes ken{from{transform:scale(1.01)}to{transform:scale(1.1)}}
+.hero-media{position:absolute;inset:0;z-index:-2;overflow:hidden;will-change:transform}
+.hero-vid{width:100%;height:100%;object-fit:cover;object-position:center 46%;transform:scale(1.02);display:block}
+.hero-copy>*{opacity:0;transform:translateY(20px);animation:rise 1s var(--ease) forwards}
+.hero-facts{opacity:0;transform:translateY(20px);animation:rise 1s var(--ease) forwards}
+.hero-copy .eyebrow{animation-delay:.12s}.hero-copy h1{animation-delay:.24s}
+.hero-copy .sub{animation-delay:.38s}.hero-cta{animation-delay:.5s}.hero-facts{animation-delay:.64s}
+@keyframes rise{to{opacity:1;transform:none}}
 .hero:before{content:"";position:absolute;inset:0;z-index:-1;
   background:linear-gradient(to top,rgba(8,9,7,.93) 0%,rgba(8,9,7,.62) 30%,rgba(8,9,7,.3) 58%,rgba(8,9,7,.66) 100%)}
 .hero-main{flex:1;display:flex;align-items:flex-end;width:100%;max-width:1400px;margin:0 auto}
@@ -325,12 +330,12 @@ footer{background:var(--ink);color:var(--paper)}
 .fbot a:hover{color:var(--brass-2)}
 
 /* floating whatsapp */
-.fab{position:fixed;right:20px;bottom:20px;z-index:880;width:56px;height:56px;border-radius:50%;
-  background:var(--brass);color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -12px rgba(169,127,63,.85);
+.fab{position:fixed;right:20px;bottom:20px;z-index:880;width:58px;height:58px;border-radius:50%;
+  background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.7);
   transition:transform .4s var(--ease),background .3s}
 .fab svg{width:27px;height:27px}
-.fab:hover{transform:scale(1.07);background:var(--brass-3)}
-.fab:before{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid var(--brass);
+.fab:hover{transform:scale(1.07);background:#1EBE5A}
+.fab:before{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid #25D366;
   animation:ring 2.8s ease-out infinite}
 @keyframes ring{0%{transform:scale(1);opacity:.6}70%{transform:scale(1.5);opacity:0}100%{opacity:0}}
 .fab .tip{position:absolute;right:calc(100% + 12px);top:50%;transform:translateY(-50%) scale(.96);
@@ -338,6 +343,21 @@ footer{background:var(--ink);color:var(--paper)}
   text-transform:uppercase;padding:7px 11px;border-radius:100px;white-space:nowrap;opacity:0;pointer-events:none;
   transition:.3s var(--ease)}
 .fab:hover .tip{opacity:1;transform:translateY(-50%) scale(1)}
+
+/* catalogue */
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,24px)}
+.cat-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .55s var(--ease),box-shadow .55s var(--ease)}
+.cat-card:hover{transform:translateY(-5px);box-shadow:0 26px 46px -30px rgba(17,19,16,.55)}
+.cat-card .im{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-3)}
+.cat-card .im img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.cat-card:hover .im img{transform:scale(1.06)}
+.cat-card .tag{position:absolute;top:11px;left:11px;background:rgba(17,19,16,.84);color:#fff;font-family:var(--mono);
+  font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;padding:5px 10px;border-radius:100px}
+.cat-body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+.cat-body h3{margin:0;font-family:var(--serif);font-size:18px;font-weight:500;line-height:1.2}
+.cat-body p{margin:0;font-size:12.5px;line-height:1.55;color:var(--muted)}
+.cat-body .enq{margin-top:auto;align-self:flex-start;margin-top:14px}
 
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:9990;background:rgba(9,10,8,.97);display:none;align-items:center;justify-content:center;padding:20px}
@@ -401,7 +421,14 @@ footer{background:var(--ink);color:var(--paper)}
   .vrow{grid-template-columns:1fr;gap:4px}
   .lb .prev{left:2px}.lb .next{right:2px}
   .lb .close{top:-46px}
-  .fab{right:16px;bottom:16px;width:52px;height:52px}
+  .cat-grid{grid-template-columns:repeat(2,1fr);gap:11px}
+  .cat-card{border-radius:13px}
+  .cat-body{padding:12px 12px 14px;gap:5px}
+  .cat-body h3{font-size:15px}
+  .cat-body p{font-size:11.5px;line-height:1.45}
+  .cat-body .enq{margin-top:10px;font-size:9.5px;padding:9px 12px}
+  .cat-card .im{aspect-ratio:1/1}
+  .fab{right:16px;bottom:16px;width:54px;height:54px}
   .fab .tip{display:none}
   body{padding-bottom:0}
   .sechead{gap:16px}
@@ -423,12 +450,13 @@ footer{background:var(--ink);color:var(--paper)}
   </div>
   <nav class="nav" id="nav">
     <a class="brand" href="#top" aria-label="Infinity Car Decor home">
-      <img class="mk" src="logo.jpg" alt="">
+      <img class="mk" src="logo.webp" alt="">
       <span class="txt"><b>INFINITY</b><span>Car Decor &amp; Care</span></span>
     </a>
     <div class="links" id="links">
       <a href="#studio">The studio</a>
       <a href="#services">Services</a>
+      <a href="#shop">Shop</a>
       <a href="#work">Our work</a>
       <a href="#build">Build yours</a>
       <a href="#faq">FAQ</a>
@@ -448,15 +476,16 @@ footer{background:var(--ink);color:var(--paper)}
 
 <div class="menu" id="menu">
   <div class="menu-top">
-    <a class="brand" href="#top"><img class="mk" src="logo.jpg" alt=""><span class="txt"><b>INFINITY</b><span>Car Decor &amp; Care</span></span></a>
+    <a class="brand" href="#top"><img class="mk" src="logo.webp" alt=""><span class="txt"><b>INFINITY</b><span>Car Decor &amp; Care</span></span></a>
     <button class="iconbtn" id="mx" aria-label="Close" style="border-color:var(--line)">✕</button>
   </div>
   <a class="ml" href="#studio"><i>01</i><b>The studio</b></a>
   <a class="ml" href="#services"><i>02</i><b>Services</b></a>
-  <a class="ml" href="#work"><i>03</i><b>Our work</b></a>
-  <a class="ml" href="#build"><i>04</i><b>Build yours</b></a>
-  <a class="ml" href="#faq"><i>05</i><b>FAQ</b></a>
-  <a class="ml" href="#visit"><i>06</i><b>Visit</b></a>
+  <a class="ml" href="#shop"><i>03</i><b>Shop</b></a>
+  <a class="ml" href="#work"><i>04</i><b>Our work</b></a>
+  <a class="ml" href="#build"><i>05</i><b>Build yours</b></a>
+  <a class="ml" href="#faq"><i>06</i><b>FAQ</b></a>
+  <a class="ml" href="#visit"><i>07</i><b>Visit</b></a>
   <div class="menu-foot">
     <a class="btn btn-brass" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor!%20I%20saw%20your%20website." target="_blank" rel="noopener">WhatsApp the studio</a>
     <span class="mono">+91 90756 07905 · @infinity_car_decor05</span>
@@ -468,10 +497,11 @@ footer{background:var(--ink);color:var(--paper)}
 
   <!-- HERO -->
   <section class="hero">
-    <picture>
-      <source media="(max-width:760px)" srcset="img/hero-m.jpg">
-      <img class="hero-img" src="img/hero.jpg" alt="Inside the Infinity Car Decor studio in Govind Nagar, Nashik" fetchpriority="high">
-    </picture>
+    <div class="hero-media" id="heroMedia">
+      <video id="heroVid" class="hero-vid" poster="img/hero.webp" muted playsinline preload="metadata" autoplay disablepictureinpicture aria-hidden="true">
+        <source src="img/hero.mp4" type="video/mp4">
+      </video>
+    </div>
     <div class="hero-main">
       <div class="hero-copy">
         <span class="eyebrow" style="color:var(--brass-2)">Govind Nagar · Nashik</span>
@@ -507,7 +537,7 @@ footer{background:var(--ink);color:var(--paper)}
         </div>
       </div>
       <div class="studio-art rv">
-        <div class="ph"><img src="img/workshop.jpg" alt="The Infinity Car Decor workshop bay" loading="lazy"></div>
+        <div class="ph"><img src="img/workshop.webp" alt="The Infinity Car Decor workshop bay" loading="lazy"></div>
         <div class="badge"><b>5.0</b><span>Google · 5 reviews</span></div>
       </div>
     </div>
@@ -525,21 +555,21 @@ footer{background:var(--ink);color:var(--paper)}
       </div>
       <div class="svc">
         <div class="svc-art rv" id="svcArt">
-          <img class="on" src="img/seats.jpg" alt="Custom seat covers" data-i="0">
-          <img src="img/ppf.jpg" alt="Paint protection film" data-i="1">
-          <img src="img/ceramic.jpg" alt="Ceramic coating" data-i="2">
-          <img src="img/workshop.jpg" alt="Paint correction" data-i="3">
-          <img src="img/ambient.jpg" alt="Ambient lighting" data-i="4">
-          <img src="img/audio.jpg" alt="Infotainment" data-i="5">
-          <img src="img/headlight.jpg" alt="Headlight upgrade" data-i="6">
-          <img src="img/hero.jpg" alt="Interior and accessories" data-i="7">
+          <img class="on" src="img/seats.webp" alt="Custom seat covers" data-i="0">
+          <img src="img/ppf.webp" alt="Paint protection film" data-i="1">
+          <img src="img/ceramic.webp" alt="Ceramic coating" data-i="2">
+          <img src="img/workshop.webp" alt="Paint correction" data-i="3">
+          <img src="img/ambient.webp" alt="Ambient lighting" data-i="4">
+          <img src="img/audio.webp" alt="Infotainment" data-i="5">
+          <img src="img/headlight.webp" alt="Headlight upgrade" data-i="6">
+          <img src="img/hero.webp" alt="Interior and accessories" data-i="7">
           <div class="cap"><i id="svcCap">01 · Seat covers</i></div>
         </div>
         <div class="svc-list" id="svcList">
           <div class="svc-row">
             <button class="hd"><span class="n">01</span><h3>Seat covers</h3><span class="plus"></span></button>
             <div class="svc-body"><div class="in">
-              <img class="svc-m-img" src="img/seats.jpg" alt="" loading="lazy">
+              <img class="svc-m-img" src="img/seats.webp" alt="" loading="lazy">
               <p>Custom-stitched covers built to your car's exact seat geometry — no loose flaps, no slipping. Leather, nappa, alcantara and curtain options.</p>
               <ul><li>Bucket fitment</li><li>Nappa leather</li><li>Curtains</li><li>Lamination</li><li>Under-thigh support</li></ul>
             </div></div>
@@ -547,7 +577,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div class="svc-row">
             <button class="hd"><span class="n">02</span><h3>Paint protection film</h3><span class="plus"></span></button>
             <div class="svc-body"><div class="in">
-              <img class="svc-m-img" src="img/ppf.jpg" alt="" loading="lazy">
+              <img class="svc-m-img" src="img/ppf.webp" alt="" loading="lazy">
               <p>Self-healing film that takes the stone chips, scratches and swirl marks so your paint doesn't. Gloss or matte, full body or high-impact panels.</p>
               <ul><li>Full body PPF</li><li>Gloss / matte</li><li>Interior PPF</li><li>Self-healing</li></ul>
             </div></div>
@@ -555,7 +585,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div class="svc-row">
             <button class="hd"><span class="n">03</span><h3>Ceramic &amp; graphene</h3><span class="plus"></span></button>
             <div class="svc-body"><div class="in">
-              <img class="svc-m-img" src="img/ceramic.jpg" alt="" loading="lazy">
+              <img class="svc-m-img" src="img/ceramic.webp" alt="" loading="lazy">
               <p>3M ceramic and graphene coatings that lock in gloss and make the wash effortless. Protection measured in years, not weeks.</p>
               <ul><li>3M ceramic</li><li>Graphene</li><li>Up to 5 years</li><li>Glass &amp; alloy</li></ul>
             </div></div>
@@ -563,7 +593,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div class="svc-row">
             <button class="hd"><span class="n">04</span><h3>Rubbing &amp; polishing</h3><span class="plus"></span></button>
             <div class="svc-body"><div class="in">
-              <img class="svc-m-img" src="img/workshop.jpg" alt="" loading="lazy">
+              <img class="svc-m-img" src="img/workshop.webp" alt="" loading="lazy">
               <p>Machine paint correction that pulls out swirls, water spots and dull patches, then polishes the depth back into the clear coat.</p>
               <ul><li>Paint correction</li><li>Swirl removal</li><li>Interior deep clean</li><li>Headlight restore</li></ul>
             </div></div>
@@ -571,7 +601,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div class="svc-row">
             <button class="hd"><span class="n">05</span><h3>Ambient lighting</h3><span class="plus"></span></button>
             <div class="svc-body"><div class="in">
-              <img class="svc-m-img" src="img/ambient.jpg" alt="" loading="lazy">
+              <img class="svc-m-img" src="img/ambient.webp" alt="" loading="lazy">
               <p>Dashboard, footwell and door lighting with factory-level routing — no visible wires, no loose strips, app or stalk control.</p>
               <ul><li>Dashboard lines</li><li>Footwell</li><li>Door panels</li><li>App control</li></ul>
             </div></div>
@@ -579,7 +609,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div class="svc-row">
             <button class="hd"><span class="n">06</span><h3>Audio &amp; infotainment</h3><span class="plus"></span></button>
             <div class="svc-body"><div class="in">
-              <img class="svc-m-img" src="img/audio.jpg" alt="" loading="lazy">
+              <img class="svc-m-img" src="img/audio.webp" alt="" loading="lazy">
               <p>Android screens with wireless Android Auto and CarPlay, steering controls kept working, plus speakers, amps and damping.</p>
               <ul><li>Android screens</li><li>Android Auto</li><li>Apple CarPlay</li><li>Damping</li><li>Speakers</li></ul>
             </div></div>
@@ -587,7 +617,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div class="svc-row">
             <button class="hd"><span class="n">07</span><h3>Lighting upgrades</h3><span class="plus"></span></button>
             <div class="svc-body"><div class="in">
-              <img class="svc-m-img" src="img/headlight.jpg" alt="" loading="lazy">
+              <img class="svc-m-img" src="img/headlight.webp" alt="" loading="lazy">
               <p>Projector headlights, tri-colour fog lamps and connected tail lamp setups — properly aimed, properly sealed, no fogging.</p>
               <ul><li>Projectors</li><li>Tri-colour fogs</li><li>Connecting tail lamps</li><li>Auxiliary lamps</li></ul>
             </div></div>
@@ -595,7 +625,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div class="svc-row">
             <button class="hd"><span class="n">08</span><h3>Interior &amp; accessories</h3><span class="plus"></span></button>
             <div class="svc-body"><div class="in">
-              <img class="svc-m-img" src="img/hero.jpg" alt="" loading="lazy">
+              <img class="svc-m-img" src="img/hero.webp" alt="" loading="lazy">
               <p>The details that make a cabin feel expensive: steering wraps, 7D mats, AC vent upgrades, chrome and underbody coating.</p>
               <ul><li>Steering wrap</li><li>7D mats</li><li>AC vents</li><li>Underbody coating</li><li>Chrome delete</li></ul>
             </div></div>
@@ -605,19 +635,134 @@ footer{background:var(--ink);color:var(--paper)}
     </div>
   </section>
 
+  <!-- SHOP -->
+  <section class="paper" id="shop">
+    <div class="wrap">
+      <div class="sechead">
+        <div>
+          <span class="idx rv">03 — The counter</span>
+          <h2 class="rv">Everything on the shelf.</h2>
+        </div>
+        <p class="lead rv">What we fit most weeks. Pick anything and the enquiry lands on WhatsApp already named, so you don't have to describe it.</p>
+      </div>
+      <div class="cat-grid">
+        <article class="cat-card rv">
+          <div class="im"><img src="work/w16.webp" alt="Seat covers" loading="lazy" decoding="async"><span class="tag">Most asked</span></div>
+          <div class="cat-body">
+            <h3>Seat covers</h3>
+            <p>Nappa, Alcantara, lamination and curtains, stitched to your model.</p>
+            <a class="btn btn-out-ink btn-sm enq" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor%21%20I%20want%20to%20know%20more%20about%20seat%20covers%20for%20my%20car." target="_blank" rel="noopener">Enquire
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="cat-card rv">
+          <div class="im"><img src="work/w08.webp" alt="7D floor mats" loading="lazy" decoding="async"></div>
+          <div class="cat-body">
+            <h3>7D floor mats</h3>
+            <p>Custom-fit mats, anti-skid base, wipes clean in seconds.</p>
+            <a class="btn btn-out-ink btn-sm enq" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor%21%20I%20want%20to%20know%20more%20about%207D%20floor%20mats%20for%20my%20car." target="_blank" rel="noopener">Enquire
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="cat-card rv">
+          <div class="im"><img src="work/w19.webp" alt="Steering wrap" loading="lazy" decoding="async"></div>
+          <div class="cat-body">
+            <h3>Steering wrap</h3>
+            <p>Hand-stitched leather or carbon, wrapped to the wheel you already have.</p>
+            <a class="btn btn-out-ink btn-sm enq" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor%21%20I%20want%20to%20know%20more%20about%20a%20steering%20wheel%20wrap%20for%20my%20car." target="_blank" rel="noopener">Enquire
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="cat-card rv">
+          <div class="im"><img src="work/w31.webp" alt="Ambient lighting" loading="lazy" decoding="async"></div>
+          <div class="cat-body">
+            <h3>Ambient lighting</h3>
+            <p>64-colour dash and footwell lighting, wired to the factory switches.</p>
+            <a class="btn btn-out-ink btn-sm enq" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor%21%20I%20want%20to%20know%20more%20about%20ambient%20lighting%20for%20my%20car." target="_blank" rel="noopener">Enquire
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="cat-card rv">
+          <div class="im"><img src="work/w30.webp" alt="Android screen" loading="lazy" decoding="async"></div>
+          <div class="cat-body">
+            <h3>Android screen</h3>
+            <p>9 and 10 inch units with CarPlay, DSP and steering controls kept.</p>
+            <a class="btn btn-out-ink btn-sm enq" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor%21%20I%20want%20to%20know%20more%20about%20an%20Android%20screen%20for%20my%20car." target="_blank" rel="noopener">Enquire
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="cat-card rv">
+          <div class="im"><img src="img/audio.webp" alt="Audio upgrade" loading="lazy" decoding="async"></div>
+          <div class="cat-body">
+            <h3>Audio upgrade</h3>
+            <p>Component speakers, subwoofer and damping for a proper cabin.</p>
+            <a class="btn btn-out-ink btn-sm enq" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor%21%20I%20want%20to%20know%20more%20about%20an%20audio%20upgrade%20for%20my%20car." target="_blank" rel="noopener">Enquire
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="cat-card rv">
+          <div class="im"><img src="work/w02.webp" alt="Headlights" loading="lazy" decoding="async"></div>
+          <div class="cat-body">
+            <h3>Headlights</h3>
+            <p>Projector setups, tri-colour fog lamps and connecting tail lights.</p>
+            <a class="btn btn-out-ink btn-sm enq" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor%21%20I%20want%20to%20know%20more%20about%20a%20headlight%20upgrade%20for%20my%20car." target="_blank" rel="noopener">Enquire
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="cat-card rv">
+          <div class="im"><img src="work/w18.webp" alt="Sun films" loading="lazy" decoding="async"></div>
+          <div class="cat-body">
+            <h3>Sun films</h3>
+            <p>Ceramic film with IR cut, legal shades, no bubbling.</p>
+            <a class="btn btn-out-ink btn-sm enq" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor%21%20I%20want%20to%20know%20more%20about%20sun%20films%20for%20my%20car." target="_blank" rel="noopener">Enquire
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="cat-card rv">
+          <div class="im"><img src="work/w27.webp" alt="Body cover" loading="lazy" decoding="async"></div>
+          <div class="cat-body">
+            <h3>Body cover</h3>
+            <p>Waterproof, UV-treated covers with mirror pockets.</p>
+            <a class="btn btn-out-ink btn-sm enq" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor%21%20I%20want%20to%20know%20more%20about%20a%20body%20cover%20for%20my%20car." target="_blank" rel="noopener">Enquire
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="cat-card rv">
+          <div class="im"><img src="work/w23.webp" alt="Interior care" loading="lazy" decoding="async"></div>
+          <div class="cat-body">
+            <h3>Interior care</h3>
+            <p>Deep cabin clean, dashboard polish and a fresh set of mats.</p>
+            <a class="btn btn-out-ink btn-sm enq" href="https://wa.me/919075607905?text=Hi%20Infinity%20Car%20Decor%21%20I%20want%20to%20know%20more%20about%20interior%20cleaning%20for%20my%20car." target="_blank" rel="noopener">Enquire
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- COMPARE -->
-  <section class="paper">
+  <section class="paper2">
     <div class="wrap cmp">
       <div class="cmp-copy">
-        <span class="idx rv">03 — The difference</span>
+        <span class="idx rv">04 — The difference</span>
         <h2 class="rv">From dull to <em>depth.</em></h2>
         <p class="rv">Drag the handle. Same panel, same light — before paint correction and after a ceramic coat.</p>
         <a class="btn btn-out-ink btn-sm rv" href="#build" style="margin-top:22px">Book a paint correction</a>
       </div>
       <div class="rv">
         <div class="cmp-box" id="cmp">
-          <img src="img/ceramic-before.jpg" alt="Paint before correction">
-          <img class="after" src="img/ceramic.jpg" alt="Paint after ceramic coating">
+          <img src="img/ceramic-before.webp" alt="Paint before correction">
+          <img class="after" src="img/ceramic.webp" alt="Paint after ceramic coating">
           <span class="tag b">Before</span>
           <span class="tag a">After</span>
           <div class="cmp-bar"></div>
@@ -631,11 +776,11 @@ footer{background:var(--ink);color:var(--paper)}
   </section>
 
   <!-- WORK -->
-  <section class="paper2" id="work">
+  <section class="paper" id="work">
     <div class="wrap">
       <div class="sechead">
         <div>
-          <span class="idx rv">04 — Our work</span>
+          <span class="idx rv">05 — Our work</span>
           <h2 class="rv">Fifty builds. <em>No shortcuts.</em></h2>
         </div>
         <p class="lead rv">Straight from the studio floor. Tap any photo to see it full size.</p>
@@ -653,11 +798,11 @@ footer{background:var(--ink);color:var(--paper)}
   </section>
 
   <!-- BUILD -->
-  <section class="paper" id="build">
+  <section class="paper2" id="build">
     <div class="wrap">
       <div class="sechead">
         <div>
-          <span class="idx rv">05 — Build yours</span>
+          <span class="idx rv">06 — Build yours</span>
           <h2 class="rv">Tell us the car. We'll tell you the plan.</h2>
         </div>
         <p class="lead rv">Three taps and your message is written. It opens in WhatsApp, ready to send.</p>
@@ -715,11 +860,11 @@ footer{background:var(--ink);color:var(--paper)}
   </section>
 
   <!-- INSTAGRAM -->
-  <section class="paper2">
+  <section class="paper">
     <div class="wrap ig">
       <div>
-        <img class="logo rv" src="logo.jpg" alt="Infinity Car Decor logo">
-        <span class="idx rv">06 — On Instagram</span>
+        <img class="logo rv" src="logo.webp" alt="Infinity Car Decor logo">
+        <span class="idx rv">07 — On Instagram</span>
         <h3 class="rv">@infinity_car_decor05</h3>
         <p class="rv">Every build goes up here first — new cars, new finishes, new arrivals.</p>
         <div class="ig-stats rv">
@@ -730,22 +875,22 @@ footer{background:var(--ink);color:var(--paper)}
         <a class="btn btn-out-ink btn-sm rv" href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener">Follow on Instagram</a>
       </div>
       <div class="ig-grid rv">
-        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w23.jpg" alt="Innova Crysta seat covers" loading="lazy"></a>
-        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w31.jpg" alt="Skoda Rapid ambient light" loading="lazy"></a>
-        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w22.jpg" alt="Safari leather seat covers" loading="lazy"></a>
-        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w33.jpg" alt="Tri-colour fog lamps" loading="lazy"></a>
-        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w27.jpg" alt="Ertiga PPF" loading="lazy"></a>
-        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w19.jpg" alt="Scorpio interior" loading="lazy"></a>
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w23.webp" alt="Innova Crysta seat covers" loading="lazy"></a>
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w31.webp" alt="Skoda Rapid ambient light" loading="lazy"></a>
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w22.webp" alt="Safari leather seat covers" loading="lazy"></a>
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w33.webp" alt="Tri-colour fog lamps" loading="lazy"></a>
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w27.webp" alt="Ertiga PPF" loading="lazy"></a>
+        <a href="https://instagram.com/infinity_car_decor05" target="_blank" rel="noopener"><img src="work/w19.webp" alt="Scorpio interior" loading="lazy"></a>
       </div>
     </div>
   </section>
 
   <!-- REVIEWS -->
-  <section class="paper">
+  <section class="paper2">
     <div class="wrap">
       <div class="sechead">
         <div>
-          <span class="idx rv">07 — Reviews</span>
+          <span class="idx rv">08 — Reviews</span>
           <h2 class="rv">Rated <em>5.0</em> on Google.</h2>
           <div class="gscore rv"><b>5.0</b><span style="letter-spacing:.28em;color:var(--brass);font-size:11px">★★★★★</span><span style="color:var(--muted);font-size:12px">from 5 reviews</span></div>
         </div>
@@ -760,10 +905,10 @@ footer{background:var(--ink);color:var(--paper)}
   </section>
 
   <!-- FAQ -->
-  <section class="paper2" id="faq">
+  <section class="paper" id="faq">
     <div class="wrap faq">
       <div>
-        <span class="idx rv">08 — Questions</span>
+        <span class="idx rv">09 — Questions</span>
         <h2 class="rv">Before you <em>come in.</em></h2>
         <p class="rv" style="color:var(--muted);font-size:14.5px;line-height:1.75;margin-top:16px;max-width:30ch">Still unsure about something? Message the studio on WhatsApp — they answer during shop hours.</p>
       </div>
@@ -797,10 +942,10 @@ footer{background:var(--ink);color:var(--paper)}
   </section>
 
   <!-- VISIT -->
-  <section class="paper" id="visit">
+  <section class="paper2" id="visit">
     <div class="wrap vgrid">
       <div>
-        <span class="idx rv">09 — Find the studio</span>
+        <span class="idx rv">10 — Find the studio</span>
         <h2 class="rv" style="margin-bottom:26px">Come see the <em>finish.</em></h2>
         <div class="vlist rv">
           <div class="vrow"><span>Address</span><p>Infinity Car Decor &amp; Car Care<br>Mumbai Naka, Govind Nagar<br>Nashik, Maharashtra 422009</p></div>
@@ -828,7 +973,7 @@ footer{background:var(--ink);color:var(--paper)}
     </div>
     <div class="fcols">
       <div>
-        <a class="brand" href="#top" style="color:var(--paper)"><img class="mk" src="logo.jpg" alt=""><span class="txt"><b>INFINITY</b><span>Car Decor &amp; Care</span></span></a>
+        <a class="brand" href="#top" style="color:var(--paper)"><img class="mk" src="logo.webp" alt=""><span class="txt"><b>INFINITY</b><span>Car Decor &amp; Care</span></span></a>
         <p>Luxury car styling and complete car care at Mumbai Naka, Govind Nagar, Nashik.</p>
       </div>
       <div class="fcol">
@@ -982,7 +1127,7 @@ footer{background:var(--ink);color:var(--paper)}
   var grid=$('#wgrid');
   grid.innerHTML=items.map(function(p,i){
     return '<button class="wcard rv" data-c="'+p.c+'" data-i="'+i+'">'+
-      '<span class="frame"><img src="work/'+p.s+'.jpg" alt="'+p.t+'" loading="lazy"></span>'+
+      '<span class="frame"><img src="work/'+p.s+'.webp" alt="'+p.t+'" loading="lazy"></span>'+
       '<span class="meta"><b>'+p.t+'</b><span>'+p.k+'</span></span></button>';
   }).join('');
   var cards=$$('.wcard',grid);
@@ -1001,7 +1146,7 @@ footer{background:var(--ink);color:var(--paper)}
   function show(i){
     cur=(i+items.length)%items.length;
     var p=items[cur];
-    lbImg.src='work/'+p.s+'.jpg';lbImg.alt=p.t;lbT.textContent=p.t;lbC.textContent=p.k;
+    lbImg.src='work/'+p.s+'.webp';lbImg.alt=p.t;lbT.textContent=p.t;lbC.textContent=p.k;
     lb.classList.add('on');document.body.style.overflow='hidden';
   }
   cards.forEach(function(c){c.addEventListener('click',function(){show(+c.dataset.i)})});
@@ -1015,6 +1160,27 @@ footer{background:var(--ink);color:var(--paper)}
     if(e.key==='ArrowRight')show(cur+1);
     if(e.key==='ArrowLeft')show(cur-1);
   });
+
+  /* hero video: play once, hold the last frame */
+  var hv=$('#heroVid'),hm=$('#heroMedia');
+  if(hv){
+    hv.addEventListener('ended',function(){hv.pause();});
+    var p=false;
+    hv.addEventListener('playing',function(){p=true;});
+    setTimeout(function(){ if(!p && hv.paused){ hv.play().catch(function(){}); } },1200);
+  }
+  /* subtle parallax */
+  if(hm && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var pr=false;
+    addEventListener('scroll',function(){
+      if(pr) return; pr=true;
+      requestAnimationFrame(function(){
+        var y=window.scrollY;
+        if(y<window.innerHeight*1.2){ hm.style.transform='translate3d(0,'+(y*0.16).toFixed(1)+'px,0)'; }
+        pr=false;
+      });
+    },{passive:true});
+  }
 
   /* builder */
   var veh=null,picked=[],when=null;
